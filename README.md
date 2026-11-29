@@ -5,9 +5,9 @@
 ### Le répertoire open-source des **vraies** offres d'Alternance et de Stage en France, propulsé par [JobShift](https://www.tryjobshift.com/alternances-2026?utm_source=github&utm_medium=repo&utm_campaign=alternances_2026)
 
 [![Offres Actives](https://img.shields.io/badge/Offres_actives-1_500-2EC4B6?style=for-the-badge)](https://www.tryjobshift.com/alternances-2026?utm_source=github&utm_medium=repo&utm_campaign=alternances_2026)
-[![Alternances](https://img.shields.io/badge/Alternances-642-2563eb?style=for-the-badge)](https://www.tryjobshift.com/alternances-2026?kind=alternance&utm_source=github&utm_medium=repo&utm_campaign=alternances_2026)
-[![Stages](https://img.shields.io/badge/Stages-858-7c3aed?style=for-the-badge)](https://www.tryjobshift.com/alternances-2026?kind=stage&utm_source=github&utm_medium=repo&utm_campaign=alternances_2026)
-[![Mise à jour](https://img.shields.io/badge/Mise_%C3%A0_jour-2026--11--28-111827?style=for-the-badge)](https://www.tryjobshift.com/alternances-2026?utm_source=github&utm_medium=repo&utm_campaign=alternances_2026)
+[![Alternances](https://img.shields.io/badge/Alternances-643-2563eb?style=for-the-badge)](https://www.tryjobshift.com/alternances-2026?kind=alternance&utm_source=github&utm_medium=repo&utm_campaign=alternances_2026)
+[![Stages](https://img.shields.io/badge/Stages-857-7c3aed?style=for-the-badge)](https://www.tryjobshift.com/alternances-2026?kind=stage&utm_source=github&utm_medium=repo&utm_campaign=alternances_2026)
+[![Mise à jour](https://img.shields.io/badge/Mise_%C3%A0_jour-2026--11--29-111827?style=for-the-badge)](https://www.tryjobshift.com/alternances-2026?utm_source=github&utm_medium=repo&utm_campaign=alternances_2026)
 
 **[⚡ Ouvrir le Radar Interactif + Auto-Apply 1-Clic sur JobShift](https://www.tryjobshift.com/alternances-2026?utm_source=github&utm_medium=repo&utm_campaign=alternances_2026)**
 
@@ -29,7 +29,7 @@ Inspiré du modèle américain de **SimplifyJobs** (`Summer2026-Internships`), c
 
 - [💻 Tech, Data & IA (Développement, Data Science, Cybersécurité, Produit)](#tech) (41 offres)
 - [🏦 Finance, Audit & Contrôle de Gestion](#finance) (61 offres)
-- [📣 Marketing, Digital, Communication & Growth](#marketing) (100 offres)
+- [📣 Marketing, Digital, Communication & Growth](#marketing) (101 offres)
 - [🤝 Commerce, Business Development & Achats](#commerce) (123 offres)
 - [⚙️ Ingénierie, Industrie, Supply Chain & Aéronautique](#ingenierie) (137 offres)
 - [✨ Luxe, Mode, Retail & Cosmétique](#luxe) (4 offres)
@@ -142,6 +142,7 @@ Inspiré du modèle américain de **SimplifyJobs** (`Summer2026-Internships`), c
 | :--- | :--- | :--- | :--- | :--- |
 | **Voodoo** | Growth Associate - Performance Marketing (End-of-study internship) | 💼 Stage | Paris | [Postuler](https://jobs.ashbyhq.com/voodoo/ec35f065-70a7-4205-83f7-98368adb9388) · [⚡ Auto-Apply](https://www.tryjobshift.com/alternances-2026?domain=marketing&q=Growth+Associate+-+Performance+Marketing+%28End-of-study+internship%29+Voodoo&utm_source=github&utm_medium=repo&utm_campaign=alternances_2026) |
 | **Egym** | Marketing & Social Media Assistant - Stage (m/f/d) | 💼 Stage | Paris | [Postuler](https://jobs.ashbyhq.com/egym/089f5d4c-e894-4f5b-b4e0-252ebec7b84e) · [⚡ Auto-Apply](https://www.tryjobshift.com/alternances-2026?domain=marketing&q=Marketing+%26+Social+Media+Assistant+-+Stage+%28m%2Ff%2Fd%29+Egym&utm_source=github&utm_medium=repo&utm_campaign=alternances_2026) |
+| **ASTRIDSEN** | Chargé(e) de Communication Corporate & Marque Employeur en alternance (H/F) | 🎓 Alternance | Paris | [Postuler](https://app.beetween.com/WeaselWeb/p/#/apply/job/t3yt609w8z8/charge-e-de-communication-corporate-marque-employeur-en-alternance) · [⚡ Auto-Apply](https://www.tryjobshift.com/alternances-2026?domain=marketing&q=Charg%C3%A9%28e%29+de+Communication+Corporate+%26+Marque+Employeur+en+alternance+%28H%2FF%29+ASTRIDSEN&utm_source=github&utm_medium=repo&utm_campaign=alternances_2026) |
 | <img src="https://www.google.com/s2/favicons?domain=offres.u-emploi.com&sz=128" width="18" height="18" align="absmiddle" /> **U Emploi** | Apprenti(e) Communication  - Septembre 2026 | 🎓 Alternance | La Montagne | [Postuler](https://offres.u-emploi.com/fr/annonce/4611499-apprentie-communication-septembre-2026-44620-la-montagne) · [⚡ Auto-Apply](https://www.tryjobshift.com/alternances-2026?domain=marketing&q=Apprenti%28e%29+Communication++-+Septembre+2026+U+Emploi&utm_source=github&utm_medium=repo&utm_campaign=alternances_2026) |
 | <img src="https://www.google.com/s2/favicons?domain=offres.u-emploi.com&sz=128" width="18" height="18" align="absmiddle" /> **U Emploi** | Stage Chargé de projet communication Carte U et Fidélisation H/F | 💼 Stage | Rungis | [Postuler](https://offres.u-emploi.com/fr/annonce/4641359-stage-charge-de-projet-communication-carte-u-et-fidelisation-hf-94150-rungis) · [⚡ Auto-Apply](https://www.tryjobshift.com/alternances-2026?domain=marketing&q=Stage+Charg%C3%A9+de+projet+communication+Carte+U+et+Fid%C3%A9lisation+H%2FF+U+Emploi&utm_source=github&utm_medium=repo&utm_campaign=alternances_2026) |
 | <img src="https://www.google.com/s2/favicons?domain=offres.u-emploi.com&sz=128" width="18" height="18" align="absmiddle" /> **U Emploi** | Stagiaire Chargé marketing SEO / ASO H/F | 💼 Stage | RUNGIS CEDEX | [Postuler](https://offres.u-emploi.com/fr/annonce/4486931-stagiaire-charge-marketing-seo-aso-hf-94533-rungis-cedex) · [⚡ Auto-Apply](https://www.tryjobshift.com/alternances-2026?domain=marketing&q=Stagiaire+Charg%C3%A9+marketing+SEO+%2F+ASO+H%2FF+U+Emploi&utm_source=github&utm_medium=repo&utm_campaign=alternances_2026) |
@@ -179,7 +180,6 @@ Inspiré du modèle américain de **SimplifyJobs** (`Summer2026-Internships`), c
 | <img src="https://www.google.com/s2/favicons?domain=recrutement.jcdecaux.fr&sz=128" width="18" height="18" align="absmiddle" /> **JCDecaux** | Stage - Account Manager Junior Digital F/H | 💼 Stage | Neuilly-sur-Seine | [Postuler](https://recrutement.jcdecaux.fr/fr/annonce/4658451-stage-account-manager-junior-digital-fh-92200-neuilly-sur-seine) · [⚡ Auto-Apply](https://www.tryjobshift.com/alternances-2026?domain=marketing&q=Stage+-+Account+Manager+Junior+Digital+F%2FH+JCDecaux&utm_source=github&utm_medium=repo&utm_campaign=alternances_2026) |
 | <img src="https://www.google.com/s2/favicons?domain=recrutement.jcdecaux.fr&sz=128" width="18" height="18" align="absmiddle" /> **JCDecaux** | Stage - Assistant Product Marketing Manager F/H | 💼 Stage | Neuilly-sur-Seine | [Postuler](https://recrutement.jcdecaux.fr/fr/annonce/4645729-stage-assistant-product-marketing-manager-fh-92200-neuilly-sur-seine) · [⚡ Auto-Apply](https://www.tryjobshift.com/alternances-2026?domain=marketing&q=Stage+-+Assistant+Product+Marketing+Manager+F%2FH+JCDecaux&utm_source=github&utm_medium=repo&utm_campaign=alternances_2026) |
 | <img src="https://www.google.com/s2/favicons?domain=recrutement.jcdecaux.fr&sz=128" width="18" height="18" align="absmiddle" /> **JCDecaux** | Stage - Account Manager Junior Digital F/H | 💼 Stage | Neuilly-sur-Seine | [Postuler](https://recrutement.jcdecaux.fr/fr/annonce/4643847-stage-account-manager-junior-digital-fh-92200-neuilly-sur-seine) · [⚡ Auto-Apply](https://www.tryjobshift.com/alternances-2026?domain=marketing&q=Stage+-+Account+Manager+Junior+Digital+F%2FH+JCDecaux&utm_source=github&utm_medium=repo&utm_campaign=alternances_2026) |
-| <img src="https://www.google.com/s2/favicons?domain=recrutement.jcdecaux.fr&sz=128" width="18" height="18" align="absmiddle" /> **JCDecaux** | Stage Marketing IT  & Numérique Responsable F/H | 💼 Stage | Plaisir | [Postuler](https://recrutement.jcdecaux.fr/fr/annonce/4644301-stage-marketing-it-numerique-responsable-fh-78370-plaisir) · [⚡ Auto-Apply](https://www.tryjobshift.com/alternances-2026?domain=marketing&q=Stage+Marketing+IT++%26+Num%C3%A9rique+Responsable+F%2FH+JCDecaux&utm_source=github&utm_medium=repo&utm_campaign=alternances_2026) |
 
 <a id="commerce"></a>
 ## 🤝 Commerce, Business Development & Achats
@@ -341,5 +341,5 @@ Inspiré du modèle américain de **SimplifyJobs** (`Summer2026-Internships`), c
 
 <div align="center">
   <b>Maintenu par l'équipe <a href="https://www.tryjobshift.com">JobShift</a> (<a href="https://github.com/Jobshift">@Jobshift</a>)</b><br/>
-  <sub>1500 offres actives · Dernière mise à jour automatique : 2026-11-28</sub>
+  <sub>1500 offres actives · Dernière mise à jour automatique : 2026-11-29</sub>
 </div>
