@@ -7,7 +7,7 @@
 [![Offres Actives](https://img.shields.io/badge/Offres_actives-1_500-2EC4B6?style=for-the-badge)](https://www.tryjobshift.com/alternances-2026?utm_source=github&utm_medium=repo&utm_campaign=alternances_2026)
 [![Alternances](https://img.shields.io/badge/Alternances-643-2563eb?style=for-the-badge)](https://www.tryjobshift.com/alternances-2026?kind=alternance&utm_source=github&utm_medium=repo&utm_campaign=alternances_2026)
 [![Stages](https://img.shields.io/badge/Stages-857-7c3aed?style=for-the-badge)](https://www.tryjobshift.com/alternances-2026?kind=stage&utm_source=github&utm_medium=repo&utm_campaign=alternances_2026)
-[![Mise à jour](https://img.shields.io/badge/Mise_%C3%A0_jour-2026--11--30-111827?style=for-the-badge)](https://www.tryjobshift.com/alternances-2026?utm_source=github&utm_medium=repo&utm_campaign=alternances_2026)
+[![Mise à jour](https://img.shields.io/badge/Mise_%C3%A0_jour-2026--12--02-111827?style=for-the-badge)](https://www.tryjobshift.com/alternances-2026?utm_source=github&utm_medium=repo&utm_campaign=alternances_2026)
 
 **[⚡ Ouvrir le Radar Interactif + Auto-Apply 1-Clic sur JobShift](https://www.tryjobshift.com/alternances-2026?utm_source=github&utm_medium=repo&utm_campaign=alternances_2026)**
 
@@ -33,7 +33,7 @@ Inspiré du modèle américain de **SimplifyJobs** (`Summer2026-Internships`), c
 - [🤝 Commerce, Business Development & Achats](#commerce) (123 offres)
 - [⚙️ Ingénierie, Industrie, Supply Chain & Aéronautique](#ingenierie) (137 offres)
 - [✨ Luxe, Mode, Retail & Cosmétique](#luxe) (4 offres)
-- [👥 Ressources Humaines, Talent Acquisition & Juridique](#rh) (84 offres)
+- [👥 Ressources Humaines, Talent Acquisition & Juridique](#rh) (85 offres)
 
 ---
 
@@ -188,7 +188,7 @@ Inspiré du modèle américain de **SimplifyJobs** (`Summer2026-Internships`), c
 
 | Entreprise | Poste | Contrat | Ville | Candidature |
 | :--- | :--- | :--- | :--- | :--- |
-| **Artefact** | Accounting | 🎓 Alternance | 9th arrondissement of Paris | [Postuler](https://job-boards.greenhouse.io/artefact/jobs/8089878002) · [⚡ Auto-Apply](https://www.tryjobshift.com/alternances-2026?domain=commerce&q=Accounting+Artefact&utm_source=github&utm_medium=repo&utm_campaign=alternances_2026) |
+| **Deliveroo** | Business Development Manager - Strasbourg (CDD 6 mois) | 🎓 Alternance | Strasbourg | [Postuler](https://job-boards.greenhouse.io/deliveroo/jobs/8305505) · [⚡ Auto-Apply](https://www.tryjobshift.com/alternances-2026?domain=commerce&q=Business+Development+Manager+-+Strasbourg+%28CDD+6+mois%29+Deliveroo&utm_source=github&utm_medium=repo&utm_campaign=alternances_2026) |
 | <img src="https://www.google.com/s2/favicons?domain=doctolib.fr&sz=128" width="18" height="18" align="absmiddle" /> **Doctolib** | Stage - Assistant Commercial (x/f/m) - janvier 2027 | 💼 Stage | Strasbourg | [Postuler](https://jobs.ashbyhq.com/doctolib/640d50c5-09ec-44fd-9f53-e50d060e5d5e) · [⚡ Auto-Apply](https://www.tryjobshift.com/alternances-2026?domain=commerce&q=Stage+-+Assistant+Commercial+%28x%2Ff%2Fm%29+-+janvier+2027+Doctolib&utm_source=github&utm_medium=repo&utm_campaign=alternances_2026) |
 | **Joko** | Business Associate Intern (Online Business) | 💼 Stage | Paris | [Postuler](https://jobs.ashbyhq.com/joko/0e69a6af-f0b3-4634-aead-afdd8a7ce647) · [⚡ Auto-Apply](https://www.tryjobshift.com/alternances-2026?domain=commerce&q=Business+Associate+Intern+%28Online+Business%29+Joko&utm_source=github&utm_medium=repo&utm_campaign=alternances_2026) |
 | <img src="https://www.google.com/s2/favicons?domain=offres.u-emploi.com&sz=128" width="18" height="18" align="absmiddle" /> **U Emploi** | Apprenti employé commercial H/F | 🎓 Alternance | ROGNONAS | [Postuler](https://offres.u-emploi.com/fr/annonce/4592627-apprenti-employe-commercial-hf-13870-rognonas) · [⚡ Auto-Apply](https://www.tryjobshift.com/alternances-2026?domain=commerce&q=Apprenti+employ%C3%A9+commercial+H%2FF+U+Emploi&utm_source=github&utm_medium=repo&utm_campaign=alternances_2026) |
@@ -341,5 +341,5 @@ Inspiré du modèle américain de **SimplifyJobs** (`Summer2026-Internships`), c
 
 <div align="center">
   <b>Maintenu par l'équipe <a href="https://www.tryjobshift.com">JobShift</a> (<a href="https://github.com/Jobshift">@Jobshift</a>)</b><br/>
-  <sub>1500 offres actives · Dernière mise à jour automatique : 2026-11-30</sub>
+  <sub>1500 offres actives · Dernière mise à jour automatique : 2026-12-02</sub>
 </div>
