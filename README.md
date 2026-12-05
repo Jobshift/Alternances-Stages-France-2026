@@ -5,9 +5,9 @@
 ### Le répertoire open-source des **vraies** offres d'Alternance et de Stage en France, propulsé par [JobShift](https://www.tryjobshift.com/alternances-2026?utm_source=github&utm_medium=repo&utm_campaign=alternances_2026)
 
 [![Offres Actives](https://img.shields.io/badge/Offres_actives-1_500-2EC4B6?style=for-the-badge)](https://www.tryjobshift.com/alternances-2026?utm_source=github&utm_medium=repo&utm_campaign=alternances_2026)
-[![Alternances](https://img.shields.io/badge/Alternances-643-2563eb?style=for-the-badge)](https://www.tryjobshift.com/alternances-2026?kind=alternance&utm_source=github&utm_medium=repo&utm_campaign=alternances_2026)
-[![Stages](https://img.shields.io/badge/Stages-857-7c3aed?style=for-the-badge)](https://www.tryjobshift.com/alternances-2026?kind=stage&utm_source=github&utm_medium=repo&utm_campaign=alternances_2026)
-[![Mise à jour](https://img.shields.io/badge/Mise_%C3%A0_jour-2026--12--04-111827?style=for-the-badge)](https://www.tryjobshift.com/alternances-2026?utm_source=github&utm_medium=repo&utm_campaign=alternances_2026)
+[![Alternances](https://img.shields.io/badge/Alternances-642-2563eb?style=for-the-badge)](https://www.tryjobshift.com/alternances-2026?kind=alternance&utm_source=github&utm_medium=repo&utm_campaign=alternances_2026)
+[![Stages](https://img.shields.io/badge/Stages-858-7c3aed?style=for-the-badge)](https://www.tryjobshift.com/alternances-2026?kind=stage&utm_source=github&utm_medium=repo&utm_campaign=alternances_2026)
+[![Mise à jour](https://img.shields.io/badge/Mise_%C3%A0_jour-2026--12--05-111827?style=for-the-badge)](https://www.tryjobshift.com/alternances-2026?utm_source=github&utm_medium=repo&utm_campaign=alternances_2026)
 
 **[⚡ Ouvrir le Radar Interactif + Auto-Apply 1-Clic sur JobShift](https://www.tryjobshift.com/alternances-2026?utm_source=github&utm_medium=repo&utm_campaign=alternances_2026)**
 
@@ -27,7 +27,7 @@ Inspiré du modèle américain de **SimplifyJobs** (`Summer2026-Internships`), c
 
 ## Sommaire par domaine
 
-- [💻 Tech, Data & IA (Développement, Data Science, Cybersécurité, Produit)](#tech) (41 offres)
+- [💻 Tech, Data & IA (Développement, Data Science, Cybersécurité, Produit)](#tech) (40 offres)
 - [🏦 Finance, Audit & Contrôle de Gestion](#finance) (61 offres)
 - [📣 Marketing, Digital, Communication & Growth](#marketing) (101 offres)
 - [🤝 Commerce, Business Development & Achats](#commerce) (123 offres)
@@ -46,7 +46,6 @@ Inspiré du modèle américain de **SimplifyJobs** (`Summer2026-Internships`), c
 | :--- | :--- | :--- | :--- | :--- |
 | <img src="https://www.google.com/s2/favicons?domain=axionecarrieres.csod.com&sz=128" width="18" height="18" align="absmiddle" /> **Axione** | CONDUCTEUR TRAVAUX DATA CENTER STAGIAIRE H/F | 💼 Stage | Pau | [Postuler](https://axionecarrieres.csod.com/ux/ats/careersite/1/home/requisition/150?c=axionecarrieres) · [⚡ Auto-Apply](https://www.tryjobshift.com/alternances-2026?domain=tech&q=CONDUCTEUR+TRAVAUX+DATA+CENTER+STAGIAIRE+H%2FF+Axione&utm_source=github&utm_medium=repo&utm_campaign=alternances_2026) |
 | **Artefact** | Software Engineer | 🎓 Alternance | 9th arrondissement of Paris | [Postuler](https://job-boards.greenhouse.io/artefact/jobs/8785345002) · [⚡ Auto-Apply](https://www.tryjobshift.com/alternances-2026?domain=tech&q=Software+Engineer+Artefact&utm_source=github&utm_medium=repo&utm_campaign=alternances_2026) |
-| **Mirakl** | Data & People analytics Apprentice - January 2027 | 🎓 Alternance | Paris | [Postuler](https://job-boards.greenhouse.io/mirakl/jobs/4846754004) · [⚡ Auto-Apply](https://www.tryjobshift.com/alternances-2026?domain=tech&q=Data+%26+People+analytics+Apprentice+-+January+2027+Mirakl&utm_source=github&utm_medium=repo&utm_campaign=alternances_2026) |
 | <img src="https://www.google.com/s2/favicons?domain=recrutement.jcdecaux.fr&sz=128" width="18" height="18" align="absmiddle" /> **JCDecaux** | Stage Snowflake AI Developer F/H | 💼 Stage | Neuilly-sur-Seine | [Postuler](https://recrutement.jcdecaux.fr/fr/annonce/4659595-stage-snowflake-ai-developer-fh-92200-neuilly-sur-seine) · [⚡ Auto-Apply](https://www.tryjobshift.com/alternances-2026?domain=tech&q=Stage+Snowflake+AI+Developer+F%2FH+JCDecaux&utm_source=github&utm_medium=repo&utm_campaign=alternances_2026) |
 | <img src="https://www.google.com/s2/favicons?domain=recrutement.jcdecaux.fr&sz=128" width="18" height="18" align="absmiddle" /> **JCDecaux** | Stage - Data Engineer F/H | 💼 Stage | Neuilly-sur-Seine | [Postuler](https://recrutement.jcdecaux.fr/fr/annonce/4645717-stage-data-engineer-fh-92200-neuilly-sur-seine) · [⚡ Auto-Apply](https://www.tryjobshift.com/alternances-2026?domain=tech&q=Stage+-+Data+Engineer+F%2FH+JCDecaux&utm_source=github&utm_medium=repo&utm_campaign=alternances_2026) |
 | <img src="https://www.google.com/s2/favicons?domain=recrutement.jcdecaux.fr&sz=128" width="18" height="18" align="absmiddle" /> **JCDecaux** | Stage - Data Scientist F/H | 💼 Stage | Neuilly-sur-Seine | [Postuler](https://recrutement.jcdecaux.fr/fr/annonce/4645727-stage-data-scientist-fh-92200-neuilly-sur-seine) · [⚡ Auto-Apply](https://www.tryjobshift.com/alternances-2026?domain=tech&q=Stage+-+Data+Scientist+F%2FH+JCDecaux&utm_source=github&utm_medium=repo&utm_campaign=alternances_2026) |
@@ -84,6 +83,7 @@ Inspiré du modèle américain de **SimplifyJobs** (`Summer2026-Internships`), c
 | **Inmacwstore** | Stagiaire Data & IA - Transformation Digitale (H/F) | 💼 Stage | France | [Postuler](https://careers.flatchr.io/fr/company/inmacwstore/vacancy/zndrr9br00z9yqqy-stagiaire-data-ia-transformation-digitale-h-f/) · [⚡ Auto-Apply](https://www.tryjobshift.com/alternances-2026?domain=tech&q=Stagiaire+Data+%26+IA+-+Transformation+Digitale+%28H%2FF%29+Inmacwstore&utm_source=github&utm_medium=repo&utm_campaign=alternances_2026) |
 | **Solocal** | Alternance Développeur Full Stack & IA | 🎓 Alternance | France | [Postuler](https://careers.flatchr.io/fr/company/solocal/vacancy/l5kdwnbgkwj9yawr-alternance-developpeur-full-stack-ia/) · [⚡ Auto-Apply](https://www.tryjobshift.com/alternances-2026?domain=tech&q=Alternance+D%C3%A9veloppeur+Full+Stack+%26+IA+Solocal&utm_source=github&utm_medium=repo&utm_campaign=alternances_2026) |
 | **Solocal** | [Alternance] Data Analyst | 🎓 Alternance | France | [Postuler](https://careers.flatchr.io/fr/company/solocal/vacancy/l5kdwnbxkzmpyawr-alternance-data-analyst/) · [⚡ Auto-Apply](https://www.tryjobshift.com/alternances-2026?domain=tech&q=%5BAlternance%5D+Data+Analyst+Solocal&utm_source=github&utm_medium=repo&utm_campaign=alternances_2026) |
+| **Université d'Artois** | Développeur en algorithmes d&#x27;apprentissage automatique pour le pilotage de drones et de robots autonomes et mobiles | 🎓 Alternance | France | [Postuler](https://careers.flatchr.io/fr/company/universitedartois/vacancy/bmqj09zxxybdxorl-developpeur-en-algorithmes-dapprentissage-automatique-pour-le-pilotage-de-drones-et-de-robots-autonomes-et-mobiles/) · [⚡ Auto-Apply](https://www.tryjobshift.com/alternances-2026?domain=tech&q=D%C3%A9veloppeur+en+algorithmes+d%26%23x27%3Bapprentissage+automatique+pour+le+pilotage+de+drones+et+&utm_source=github&utm_medium=repo&utm_campaign=alternances_2026) |
 
 <a id="finance"></a>
 ## 🏦 Finance, Audit & Contrôle de Gestion
@@ -341,5 +341,5 @@ Inspiré du modèle américain de **SimplifyJobs** (`Summer2026-Internships`), c
 
 <div align="center">
   <b>Maintenu par l'équipe <a href="https://www.tryjobshift.com">JobShift</a> (<a href="https://github.com/Jobshift">@Jobshift</a>)</b><br/>
-  <sub>1500 offres actives · Dernière mise à jour automatique : 2026-12-04</sub>
+  <sub>1500 offres actives · Dernière mise à jour automatique : 2026-12-05</sub>
 </div>
