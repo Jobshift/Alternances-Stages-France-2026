@@ -7,7 +7,7 @@
 [![Offres Actives](https://img.shields.io/badge/Offres_actives-1_500-2EC4B6?style=for-the-badge)](https://www.tryjobshift.com/alternances-2026?utm_source=github&utm_medium=repo&utm_campaign=alternances_2026)
 [![Alternances](https://img.shields.io/badge/Alternances-640-2563eb?style=for-the-badge)](https://www.tryjobshift.com/alternances-2026?kind=alternance&utm_source=github&utm_medium=repo&utm_campaign=alternances_2026)
 [![Stages](https://img.shields.io/badge/Stages-860-7c3aed?style=for-the-badge)](https://www.tryjobshift.com/alternances-2026?kind=stage&utm_source=github&utm_medium=repo&utm_campaign=alternances_2026)
-[![Mise à jour](https://img.shields.io/badge/Mise_%C3%A0_jour-2026--12--06-111827?style=for-the-badge)](https://www.tryjobshift.com/alternances-2026?utm_source=github&utm_medium=repo&utm_campaign=alternances_2026)
+[![Mise à jour](https://img.shields.io/badge/Mise_%C3%A0_jour-2026--12--07-111827?style=for-the-badge)](https://www.tryjobshift.com/alternances-2026?utm_source=github&utm_medium=repo&utm_campaign=alternances_2026)
 
 **[⚡ Ouvrir le Radar Interactif + Auto-Apply 1-Clic sur JobShift](https://www.tryjobshift.com/alternances-2026?utm_source=github&utm_medium=repo&utm_campaign=alternances_2026)**
 
@@ -28,10 +28,10 @@ Inspiré du modèle américain de **SimplifyJobs** (`Summer2026-Internships`), c
 ## Sommaire par domaine
 
 - [💻 Tech, Data & IA (Développement, Data Science, Cybersécurité, Produit)](#tech) (39 offres)
-- [🏦 Finance, Audit & Contrôle de Gestion](#finance) (61 offres)
+- [🏦 Finance, Audit & Contrôle de Gestion](#finance) (62 offres)
 - [📣 Marketing, Digital, Communication & Growth](#marketing) (101 offres)
 - [🤝 Commerce, Business Development & Achats](#commerce) (122 offres)
-- [⚙️ Ingénierie, Industrie, Supply Chain & Aéronautique](#ingenierie) (137 offres)
+- [⚙️ Ingénierie, Industrie, Supply Chain & Aéronautique](#ingenierie) (136 offres)
 - [✨ Luxe, Mode, Retail & Cosmétique](#luxe) (4 offres)
 - [👥 Ressources Humaines, Talent Acquisition & Juridique](#rh) (86 offres)
 
@@ -340,5 +340,5 @@ Inspiré du modèle américain de **SimplifyJobs** (`Summer2026-Internships`), c
 
 <div align="center">
   <b>Maintenu par l'équipe <a href="https://www.tryjobshift.com">JobShift</a> (<a href="https://github.com/Jobshift">@Jobshift</a>)</b><br/>
-  <sub>1500 offres actives · Dernière mise à jour automatique : 2026-12-06</sub>
+  <sub>1500 offres actives · Dernière mise à jour automatique : 2026-12-07</sub>
 </div>
