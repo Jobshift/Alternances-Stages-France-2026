@@ -5,9 +5,9 @@
 ### Le répertoire open-source des **vraies** offres d'Alternance et de Stage en France, propulsé par [JobShift](https://www.tryjobshift.com/alternances-2026?utm_source=github&utm_medium=repo&utm_campaign=alternances_2026)
 
 [![Offres Actives](https://img.shields.io/badge/Offres_actives-1_500-2EC4B6?style=for-the-badge)](https://www.tryjobshift.com/alternances-2026?utm_source=github&utm_medium=repo&utm_campaign=alternances_2026)
-[![Alternances](https://img.shields.io/badge/Alternances-640-2563eb?style=for-the-badge)](https://www.tryjobshift.com/alternances-2026?kind=alternance&utm_source=github&utm_medium=repo&utm_campaign=alternances_2026)
-[![Stages](https://img.shields.io/badge/Stages-860-7c3aed?style=for-the-badge)](https://www.tryjobshift.com/alternances-2026?kind=stage&utm_source=github&utm_medium=repo&utm_campaign=alternances_2026)
-[![Mise à jour](https://img.shields.io/badge/Mise_%C3%A0_jour-2026--12--07-111827?style=for-the-badge)](https://www.tryjobshift.com/alternances-2026?utm_source=github&utm_medium=repo&utm_campaign=alternances_2026)
+[![Alternances](https://img.shields.io/badge/Alternances-638-2563eb?style=for-the-badge)](https://www.tryjobshift.com/alternances-2026?kind=alternance&utm_source=github&utm_medium=repo&utm_campaign=alternances_2026)
+[![Stages](https://img.shields.io/badge/Stages-862-7c3aed?style=for-the-badge)](https://www.tryjobshift.com/alternances-2026?kind=stage&utm_source=github&utm_medium=repo&utm_campaign=alternances_2026)
+[![Mise à jour](https://img.shields.io/badge/Mise_%C3%A0_jour-2026--12--08-111827?style=for-the-badge)](https://www.tryjobshift.com/alternances-2026?utm_source=github&utm_medium=repo&utm_campaign=alternances_2026)
 
 **[⚡ Ouvrir le Radar Interactif + Auto-Apply 1-Clic sur JobShift](https://www.tryjobshift.com/alternances-2026?utm_source=github&utm_medium=repo&utm_campaign=alternances_2026)**
 
@@ -29,9 +29,9 @@ Inspiré du modèle américain de **SimplifyJobs** (`Summer2026-Internships`), c
 
 - [💻 Tech, Data & IA (Développement, Data Science, Cybersécurité, Produit)](#tech) (39 offres)
 - [🏦 Finance, Audit & Contrôle de Gestion](#finance) (62 offres)
-- [📣 Marketing, Digital, Communication & Growth](#marketing) (101 offres)
-- [🤝 Commerce, Business Development & Achats](#commerce) (122 offres)
-- [⚙️ Ingénierie, Industrie, Supply Chain & Aéronautique](#ingenierie) (136 offres)
+- [📣 Marketing, Digital, Communication & Growth](#marketing) (100 offres)
+- [🤝 Commerce, Business Development & Achats](#commerce) (124 offres)
+- [⚙️ Ingénierie, Industrie, Supply Chain & Aéronautique](#ingenierie) (135 offres)
 - [✨ Luxe, Mode, Retail & Cosmétique](#luxe) (4 offres)
 - [👥 Ressources Humaines, Talent Acquisition & Juridique](#rh) (86 offres)
 
@@ -235,7 +235,6 @@ Inspiré du modèle américain de **SimplifyJobs** (`Summer2026-Internships`), c
 
 | Entreprise | Poste | Contrat | Ville | Candidature |
 | :--- | :--- | :--- | :--- | :--- |
-| <img src="https://www.google.com/s2/favicons?domain=recrutement.fleurymichon.fr&sz=128" width="18" height="18" align="absmiddle" /> **FLEURY MICHON** | STAGE - Ingénieur Qualité F/H | 💼 Stage | Mouilleron-Saint-Germain | [Postuler](https://recrutement.fleurymichon.fr/o/stage-ingenieur-qualite-fh) · [⚡ Auto-Apply](https://www.tryjobshift.com/alternances-2026?domain=ingenierie&q=STAGE+-+Ing%C3%A9nieur+Qualit%C3%A9+F%2FH+FLEURY+MICHON&utm_source=github&utm_medium=repo&utm_campaign=alternances_2026) |
 | <img src="https://www.google.com/s2/favicons?domain=recrutement.fleurymichon.fr&sz=128" width="18" height="18" align="absmiddle" /> **FLEURY MICHON** | STAGE - Ingénieur Qualité Achat F/H | 💼 Stage | La Meilleraie-Tillay | [Postuler](https://recrutement.fleurymichon.fr/o/stage-ingenieur-qualite-achat-fh) · [⚡ Auto-Apply](https://www.tryjobshift.com/alternances-2026?domain=ingenierie&q=STAGE+-+Ing%C3%A9nieur+Qualit%C3%A9+Achat+F%2FH+FLEURY+MICHON&utm_source=github&utm_medium=repo&utm_campaign=alternances_2026) |
 | <img src="https://www.google.com/s2/favicons?domain=alaragroup.com&sz=128" width="18" height="18" align="absmiddle" /> **ALARA GROUP** | Stagiaire assistant(e) ingénieur(e) | 💼 Stage | Entzheim | [Postuler](https://alaragroup.recruitee.com/o/stagiaire-assistante-ingenieure) · [⚡ Auto-Apply](https://www.tryjobshift.com/alternances-2026?domain=ingenierie&q=Stagiaire+assistant%28e%29+ing%C3%A9nieur%28e%29+ALARA+GROUP&utm_source=github&utm_medium=repo&utm_campaign=alternances_2026) |
 | <img src="https://www.google.com/s2/favicons?domain=recrutement.fleurymichon.fr&sz=128" width="18" height="18" align="absmiddle" /> **FLEURY MICHON** | STAGE - Ingénieur Optimisation des processus industriels F/H | 💼 Stage | Mouilleron-Saint-Germain | [Postuler](https://recrutement.fleurymichon.fr/o/stage-ingenieur-optimisation-des-processus-industriels-fh-1) · [⚡ Auto-Apply](https://www.tryjobshift.com/alternances-2026?domain=ingenierie&q=STAGE+-+Ing%C3%A9nieur+Optimisation+des+processus+industriels+F%2FH+FLEURY+MICHON&utm_source=github&utm_medium=repo&utm_campaign=alternances_2026) |
@@ -275,6 +274,7 @@ Inspiré du modèle américain de **SimplifyJobs** (`Summer2026-Internships`), c
 | **SCE** | Stage Ingénieur, Étude des ouvrages d’art suspendus anciens (F/H/NG) | 💼 Stage | Nantes | [Postuler](https://taleez.com/apply/stage-ingenieur-etude-des-ouvrages-d-art-suspendus-anciens-f-h-ng-nantes-sce) · [⚡ Auto-Apply](https://www.tryjobshift.com/alternances-2026?domain=ingenierie&q=Stage+Ing%C3%A9nieur%2C+%C3%89tude+des+ouvrages+d%E2%80%99art+suspendus+anciens+%28F%2FH%2FNG%29+SCE&utm_source=github&utm_medium=repo&utm_campaign=alternances_2026) |
 | **Ingeliance** | Stage Ingénieur Conception Mécanique H/F | 💼 Stage | Le Havre | [Postuler](https://taleez.com/apply/stage-ingenieur-conception-mecanique-h-f-le-havre-groupe-ingeliance-1) · [⚡ Auto-Apply](https://www.tryjobshift.com/alternances-2026?domain=ingenierie&q=Stage+Ing%C3%A9nieur+Conception+M%C3%A9canique+H%2FF+Ingeliance&utm_source=github&utm_medium=repo&utm_campaign=alternances_2026) |
 | **SCE** | Stage Ingénieur, Étude des ouvrages d’art suspendus anciens (F/H/NG) | 💼 Stage | Toulouse | [Postuler](https://taleez.com/apply/stage-ingenieur-etude-des-ouvrages-d-art-suspendus-anciens-f-h-ng-toulouse-sce) · [⚡ Auto-Apply](https://www.tryjobshift.com/alternances-2026?domain=ingenierie&q=Stage+Ing%C3%A9nieur%2C+%C3%89tude+des+ouvrages+d%E2%80%99art+suspendus+anciens+%28F%2FH%2FNG%29+SCE&utm_source=github&utm_medium=repo&utm_campaign=alternances_2026) |
+| **Schmidt Groupe** | Stage - Ingénieur(e) Automatisme & Digitalisation Maintenance : Fiabilisation et digitalisation du parc d'automates industriels (H/F) | 💼 Stage | Sélestat | [Postuler](https://taleez.com/apply/stage-ingenieur-e-automatisme-digitalisation-maintenance-fiabilisation-et-digitalisation-du-parc-d-automates-industriels-h-f-selestat-schmidt-groupe) · [⚡ Auto-Apply](https://www.tryjobshift.com/alternances-2026?domain=ingenierie&q=Stage+-+Ing%C3%A9nieur%28e%29+Automatisme+%26+Digitalisation+Maintenance+%3A+Fiabilisation+et+digitalis&utm_source=github&utm_medium=repo&utm_campaign=alternances_2026) |
 
 <a id="luxe"></a>
 ## ✨ Luxe, Mode, Retail & Cosmétique
@@ -340,5 +340,5 @@ Inspiré du modèle américain de **SimplifyJobs** (`Summer2026-Internships`), c
 
 <div align="center">
   <b>Maintenu par l'équipe <a href="https://www.tryjobshift.com">JobShift</a> (<a href="https://github.com/Jobshift">@Jobshift</a>)</b><br/>
-  <sub>1500 offres actives · Dernière mise à jour automatique : 2026-12-07</sub>
+  <sub>1500 offres actives · Dernière mise à jour automatique : 2026-12-08</sub>
 </div>
