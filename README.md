@@ -5,9 +5,9 @@
 ### Le répertoire open-source des **vraies** offres d'Alternance et de Stage en France, propulsé par [JobShift](https://www.tryjobshift.com/alternances-2026?utm_source=github&utm_medium=repo&utm_campaign=alternances_2026)
 
 [![Offres Actives](https://img.shields.io/badge/Offres_actives-1_500-2EC4B6?style=for-the-badge)](https://www.tryjobshift.com/alternances-2026?utm_source=github&utm_medium=repo&utm_campaign=alternances_2026)
-[![Alternances](https://img.shields.io/badge/Alternances-637-2563eb?style=for-the-badge)](https://www.tryjobshift.com/alternances-2026?kind=alternance&utm_source=github&utm_medium=repo&utm_campaign=alternances_2026)
-[![Stages](https://img.shields.io/badge/Stages-863-7c3aed?style=for-the-badge)](https://www.tryjobshift.com/alternances-2026?kind=stage&utm_source=github&utm_medium=repo&utm_campaign=alternances_2026)
-[![Mise à jour](https://img.shields.io/badge/Mise_%C3%A0_jour-2026--12--11-111827?style=for-the-badge)](https://www.tryjobshift.com/alternances-2026?utm_source=github&utm_medium=repo&utm_campaign=alternances_2026)
+[![Alternances](https://img.shields.io/badge/Alternances-635-2563eb?style=for-the-badge)](https://www.tryjobshift.com/alternances-2026?kind=alternance&utm_source=github&utm_medium=repo&utm_campaign=alternances_2026)
+[![Stages](https://img.shields.io/badge/Stages-865-7c3aed?style=for-the-badge)](https://www.tryjobshift.com/alternances-2026?kind=stage&utm_source=github&utm_medium=repo&utm_campaign=alternances_2026)
+[![Mise à jour](https://img.shields.io/badge/Mise_%C3%A0_jour-2026--12--12-111827?style=for-the-badge)](https://www.tryjobshift.com/alternances-2026?utm_source=github&utm_medium=repo&utm_campaign=alternances_2026)
 
 **[⚡ Ouvrir le Radar Interactif + Auto-Apply 1-Clic sur JobShift](https://www.tryjobshift.com/alternances-2026?utm_source=github&utm_medium=repo&utm_campaign=alternances_2026)**
 
@@ -29,10 +29,10 @@ Inspiré du modèle américain de **SimplifyJobs** (`Summer2026-Internships`), c
 
 - [💻 Tech, Data & IA (Développement, Data Science, Cybersécurité, Produit)](#tech) (39 offres)
 - [🏦 Finance, Audit & Contrôle de Gestion](#finance) (62 offres)
-- [📣 Marketing, Digital, Communication & Growth](#marketing) (101 offres)
+- [📣 Marketing, Digital, Communication & Growth](#marketing) (102 offres)
 - [🤝 Commerce, Business Development & Achats](#commerce) (124 offres)
-- [⚙️ Ingénierie, Industrie, Supply Chain & Aéronautique](#ingenierie) (134 offres)
-- [✨ Luxe, Mode, Retail & Cosmétique](#luxe) (4 offres)
+- [⚙️ Ingénierie, Industrie, Supply Chain & Aéronautique](#ingenierie) (133 offres)
+- [✨ Luxe, Mode, Retail & Cosmétique](#luxe) (3 offres)
 - [👥 Ressources Humaines, Talent Acquisition & Juridique](#rh) (85 offres)
 
 ---
@@ -283,7 +283,6 @@ Inspiré du modèle américain de **SimplifyJobs** (`Summer2026-Internships`), c
 
 | Entreprise | Poste | Contrat | Ville | Candidature |
 | :--- | :--- | :--- | :--- | :--- |
-| **Artefact** | E-retail Consultant | 🎓 Alternance | 9th arrondissement of Paris | [Postuler](https://job-boards.greenhouse.io/artefact/jobs/7941436002) · [⚡ Auto-Apply](https://www.tryjobshift.com/alternances-2026?domain=luxe&q=E-retail+Consultant+Artefact&utm_source=github&utm_medium=repo&utm_campaign=alternances_2026) |
 | <img src="https://www.google.com/s2/favicons?domain=careers.groupepvcp.com&sz=128" width="18" height="18" align="absmiddle" /> **Groupe PVCP** | Stage Retail & Shops bij Center Parcs De Huttenheugte | 💼 Stage | Dalen | [Postuler](https://careers.groupepvcp.com/fr/annonce/4371635-stage-retail-shops-bij-center-parcs-de-huttenheugte-7751-sh-dalen) · [⚡ Auto-Apply](https://www.tryjobshift.com/alternances-2026?domain=luxe&q=Stage+Retail+%26+Shops+bij+Center+Parcs+De+Huttenheugte+Groupe+PVCP&utm_source=github&utm_medium=repo&utm_campaign=alternances_2026) |
 | <img src="https://www.google.com/s2/favicons?domain=jobs.workatcenterparcs.com&sz=128" width="18" height="18" align="absmiddle" /> **Center Parcs** | Stage Retail & Shops bij Center Parcs De Huttenheugte | 💼 Stage | Dalen | [Postuler](https://jobs.workatcenterparcs.com/en/annonce/4371635-stage-retail-shops-bij-center-parcs-de-huttenheugte-7751-sh-dalen) · [⚡ Auto-Apply](https://www.tryjobshift.com/alternances-2026?domain=luxe&q=Stage+Retail+%26+Shops+bij+Center+Parcs+De+Huttenheugte+Center+Parcs&utm_source=github&utm_medium=repo&utm_campaign=alternances_2026) |
 | **Holdingrcconcept** | Business & Marketing Data Analyst (Luxury Retail) - Stage bilingue Français & Anglais (H/F) | 💼 Stage | France | [Postuler](https://careers.flatchr.io/fr/company/holdingrcconcept/vacancy/k0m5o9y880znxbqb-business-marketing-data-analyst-luxury-retail-stage-bilingue-francais-anglais-h-f/) · [⚡ Auto-Apply](https://www.tryjobshift.com/alternances-2026?domain=luxe&q=Business+%26+Marketing+Data+Analyst+%28Luxury+Retail%29+-+Stage+bilingue+Fran%C3%A7ais+%26+Anglais+%28H%2FF&utm_source=github&utm_medium=repo&utm_campaign=alternances_2026) |
@@ -340,5 +339,5 @@ Inspiré du modèle américain de **SimplifyJobs** (`Summer2026-Internships`), c
 
 <div align="center">
   <b>Maintenu par l'équipe <a href="https://www.tryjobshift.com">JobShift</a> (<a href="https://github.com/Jobshift">@Jobshift</a>)</b><br/>
-  <sub>1500 offres actives · Dernière mise à jour automatique : 2026-12-11</sub>
+  <sub>1500 offres actives · Dernière mise à jour automatique : 2026-12-12</sub>
 </div>
