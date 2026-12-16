@@ -29,7 +29,7 @@ Inspiré du modèle américain de **SimplifyJobs** (`Summer2026-Internships`), c
 
 - [💻 Tech, Data & IA (Développement, Data Science, Cybersécurité, Produit)](#tech) (39 offres)
 - [🏦 Finance, Audit & Contrôle de Gestion](#finance) (62 offres)
-- [📣 Marketing, Digital, Communication & Growth](#marketing) (102 offres)
+- [📣 Marketing, Digital, Communication & Growth](#marketing) (103 offres)
 - [🤝 Commerce, Business Development & Achats](#commerce) (124 offres)
 - [⚙️ Ingénierie, Industrie, Supply Chain & Aéronautique](#ingenierie) (133 offres)
 - [✨ Luxe, Mode, Retail & Cosmétique](#luxe) (3 offres)
