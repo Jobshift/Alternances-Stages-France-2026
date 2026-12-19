@@ -5,9 +5,9 @@
 ### Le répertoire open-source des **vraies** offres d'Alternance et de Stage en France, propulsé par [JobShift](https://www.tryjobshift.com/alternances-2026?utm_source=github&utm_medium=repo&utm_campaign=alternances_2026)
 
 [![Offres Actives](https://img.shields.io/badge/Offres_actives-1_500-2EC4B6?style=for-the-badge)](https://www.tryjobshift.com/alternances-2026?utm_source=github&utm_medium=repo&utm_campaign=alternances_2026)
-[![Alternances](https://img.shields.io/badge/Alternances-636-2563eb?style=for-the-badge)](https://www.tryjobshift.com/alternances-2026?kind=alternance&utm_source=github&utm_medium=repo&utm_campaign=alternances_2026)
-[![Stages](https://img.shields.io/badge/Stages-864-7c3aed?style=for-the-badge)](https://www.tryjobshift.com/alternances-2026?kind=stage&utm_source=github&utm_medium=repo&utm_campaign=alternances_2026)
-[![Mise à jour](https://img.shields.io/badge/Mise_%C3%A0_jour-2026--12--18-111827?style=for-the-badge)](https://www.tryjobshift.com/alternances-2026?utm_source=github&utm_medium=repo&utm_campaign=alternances_2026)
+[![Alternances](https://img.shields.io/badge/Alternances-637-2563eb?style=for-the-badge)](https://www.tryjobshift.com/alternances-2026?kind=alternance&utm_source=github&utm_medium=repo&utm_campaign=alternances_2026)
+[![Stages](https://img.shields.io/badge/Stages-863-7c3aed?style=for-the-badge)](https://www.tryjobshift.com/alternances-2026?kind=stage&utm_source=github&utm_medium=repo&utm_campaign=alternances_2026)
+[![Mise à jour](https://img.shields.io/badge/Mise_%C3%A0_jour-2026--12--19-111827?style=for-the-badge)](https://www.tryjobshift.com/alternances-2026?utm_source=github&utm_medium=repo&utm_campaign=alternances_2026)
 
 **[⚡ Ouvrir le Radar Interactif + Auto-Apply 1-Clic sur JobShift](https://www.tryjobshift.com/alternances-2026?utm_source=github&utm_medium=repo&utm_campaign=alternances_2026)**
 
@@ -28,9 +28,9 @@ Inspiré du modèle américain de **SimplifyJobs** (`Summer2026-Internships`), c
 ## Sommaire par domaine
 
 - [💻 Tech, Data & IA (Développement, Data Science, Cybersécurité, Produit)](#tech) (39 offres)
-- [🏦 Finance, Audit & Contrôle de Gestion](#finance) (62 offres)
-- [📣 Marketing, Digital, Communication & Growth](#marketing) (103 offres)
-- [🤝 Commerce, Business Development & Achats](#commerce) (124 offres)
+- [🏦 Finance, Audit & Contrôle de Gestion](#finance) (61 offres)
+- [📣 Marketing, Digital, Communication & Growth](#marketing) (102 offres)
+- [🤝 Commerce, Business Development & Achats](#commerce) (126 offres)
 - [⚙️ Ingénierie, Industrie, Supply Chain & Aéronautique](#ingenierie) (133 offres)
 - [✨ Luxe, Mode, Retail & Cosmétique](#luxe) (3 offres)
 - [👥 Ressources Humaines, Talent Acquisition & Juridique](#rh) (85 offres)
@@ -124,13 +124,13 @@ Inspiré du modèle américain de **SimplifyJobs** (`Summer2026-Internships`), c
 | **EXCO** | Stage Audit financier (H/F) - Martinique - 6 mois - Octobre 2026 à Mars 2027 | 💼 Stage | — | [Postuler](https://careers.flatchr.io/fr/company/exco/vacancy/qgylqn1jzjm9me0y-stage-audit-financier-h-f-martinique-6-mois-octobre-2026-a-mars-2027/) · [⚡ Auto-Apply](https://www.tryjobshift.com/alternances-2026?domain=finance&q=Stage+Audit+financier+%28H%2FF%29+-+Martinique+-+6+mois+-+Octobre+2026+%C3%A0+Mars+2027+EXCO&utm_source=github&utm_medium=repo&utm_campaign=alternances_2026) |
 | **EXCO** | Assistant collaborateur comptable  - Stage - Paris 12 | 💼 Stage | — | [Postuler](https://careers.flatchr.io/fr/company/exco/vacancy/r8q3bp4j8d5n0rmg-reviseur-comptable-stage-paris-12/) · [⚡ Auto-Apply](https://www.tryjobshift.com/alternances-2026?domain=finance&q=Assistant+collaborateur+comptable++-+Stage+-+Paris+12+EXCO&utm_source=github&utm_medium=repo&utm_campaign=alternances_2026) |
 | **EXCO** | STAGE ASSISTANT COMPTABLE | 💼 Stage | — | [Postuler](https://careers.flatchr.io/fr/company/exco/vacancy/z7gwqnjajmxdjrak-stage-assistant-comptable/) · [⚡ Auto-Apply](https://www.tryjobshift.com/alternances-2026?domain=finance&q=STAGE+ASSISTANT+COMPTABLE+EXCO&utm_source=github&utm_medium=repo&utm_campaign=alternances_2026) |
-| <img src="https://www.google.com/s2/favicons?domain=photosol.com&sz=128" width="18" height="18" align="absmiddle" /> **Photosol** | Stage - Strategic Finance Analyst (F/H) | 💼 Stage | Paris | [Postuler](https://photosol.teamtailor.com/jobs/7967246-stage-strategic-finance-analyst-f-h) · [⚡ Auto-Apply](https://www.tryjobshift.com/alternances-2026?domain=finance&q=Stage+-+Strategic+Finance+Analyst+%28F%2FH%29+Photosol&utm_source=github&utm_medium=repo&utm_campaign=alternances_2026) |
 | **Club** | Chargé(e) Financements Immobiliers H/F - Stage Janvier 2027 | 💼 Stage | France | [Postuler](https://careers.flatchr.io/fr/company/clubfundinggroup/vacancy/adyjo9mjk3zpkr0r-chargee-financements-immobiliers-h-f-stage-janvier-2027/) · [⚡ Auto-Apply](https://www.tryjobshift.com/alternances-2026?domain=finance&q=Charg%C3%A9%28e%29+Financements+Immobiliers+H%2FF+-+Stage+Janvier+2027+Club&utm_source=github&utm_medium=repo&utm_campaign=alternances_2026) |
 | **Exco FSO** | Auditeur stagiaire H/F | 💼 Stage | France | [Postuler](https://careers.flatchr.io/fr/company/excofso/vacancy/1zj8md6x4jb9yz70-auditeur-stagiaire-h-f/) · [⚡ Auto-Apply](https://www.tryjobshift.com/alternances-2026?domain=finance&q=Auditeur+stagiaire+H%2FF+Exco+FSO&utm_source=github&utm_medium=repo&utm_campaign=alternances_2026) |
 | **Exco FSO** | Stagiaire contrôle de gestion H/F | 💼 Stage | France | [Postuler](https://careers.flatchr.io/fr/company/excofso/vacancy/1zj8md6xxeq9yz70-stagiaire-controle-de-gestion-h-f/) · [⚡ Auto-Apply](https://www.tryjobshift.com/alternances-2026?domain=finance&q=Stagiaire+contr%C3%B4le+de+gestion+H%2FF+Exco+FSO&utm_source=github&utm_medium=repo&utm_campaign=alternances_2026) |
 | **Exco FSO** | Stage Audit financier (H/F) - Martinique -4 à 6 mois | 💼 Stage | France | [Postuler](https://careers.flatchr.io/fr/company/excofso/vacancy/4bely9pvvaxdkekr-stage-audit-financier-h-f-martinique-4-a-6-mois/) · [⚡ Auto-Apply](https://www.tryjobshift.com/alternances-2026?domain=finance&q=Stage+Audit+financier+%28H%2FF%29+-+Martinique+-4+%C3%A0+6+mois+Exco+FSO&utm_source=github&utm_medium=repo&utm_campaign=alternances_2026) |
 | **Exco FSO** | Stagiaire Audit (H/F) - Dax ou Mont-de-Marsan | 💼 Stage | France | [Postuler](https://careers.flatchr.io/fr/company/excofso/vacancy/adyjo9mjjoopkr0r-stagiaire-audit-h-f-dax-ou-mont-de-marsan/) · [⚡ Auto-Apply](https://www.tryjobshift.com/alternances-2026?domain=finance&q=Stagiaire+Audit+%28H%2FF%29+-+Dax+ou+Mont-de-Marsan+Exco+FSO&utm_source=github&utm_medium=repo&utm_campaign=alternances_2026) |
 | **Exco FSO** | Apprenti collaborateur comptable H/F | 🎓 Alternance | France | [Postuler](https://careers.flatchr.io/fr/company/excofso/vacancy/gjqbwprbyo0pardl-apprenti-collaborateur-comptable-h-f/) · [⚡ Auto-Apply](https://www.tryjobshift.com/alternances-2026?domain=finance&q=Apprenti+collaborateur+comptable+H%2FF+Exco+FSO&utm_source=github&utm_medium=repo&utm_campaign=alternances_2026) |
+| **Exco FSO** | Auditeur stagiaire H/F | 💼 Stage | France | [Postuler](https://careers.flatchr.io/fr/company/excofso/vacancy/olm5nddxk0gdagbz-auditeur-stagiaire-h-f/) · [⚡ Auto-Apply](https://www.tryjobshift.com/alternances-2026?domain=finance&q=Auditeur+stagiaire+H%2FF+Exco+FSO&utm_source=github&utm_medium=repo&utm_campaign=alternances_2026) |
 
 <a id="marketing"></a>
 ## 📣 Marketing, Digital, Communication & Growth
@@ -339,5 +339,5 @@ Inspiré du modèle américain de **SimplifyJobs** (`Summer2026-Internships`), c
 
 <div align="center">
   <b>Maintenu par l'équipe <a href="https://www.tryjobshift.com">JobShift</a> (<a href="https://github.com/Jobshift">@Jobshift</a>)</b><br/>
-  <sub>1500 offres actives · Dernière mise à jour automatique : 2026-12-18</sub>
+  <sub>1500 offres actives · Dernière mise à jour automatique : 2026-12-19</sub>
 </div>
